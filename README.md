@@ -1,7 +1,8 @@
 # 💻 Laptop Price & News Monitor
 
 An interactive Python dashboard built with Streamlit that compares laptop prices, tracks price changes over time, and displays live news headlines.
-link: https://monitoring01.streamlit.app/
+<br>
+link: `https://monitoring01.streamlit.app/`
 
 ---
 
