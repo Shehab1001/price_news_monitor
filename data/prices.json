@@ -1,0 +1,2698 @@
+{
+  "laptops": {
+    "Asus VivoBook X441NA-GA190": {
+      "current_price": 295.99,
+      "previous_price": 295.99
+    },
+    "Prestigio SmartBook 133S Dark Grey": {
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    "Prestigio SmartBook 133S Gold": {
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    "Aspire E1-510": {
+      "current_price": 306.99,
+      "previous_price": 306.99
+    },
+    "Lenovo V110-15IAP": {
+      "current_price": 356.49,
+      "previous_price": 356.49
+    },
+    "Hewlett Packard 250 G6 Dark Ash Silver": {
+      "current_price": 364.46,
+      "previous_price": 364.46
+    },
+    "Acer Aspire 3 A315-31 Black": {
+      "current_price": 408.98,
+      "previous_price": 408.98
+    },
+    "Acer Aspire A315-31-C33J": {
+      "current_price": 379.94,
+      "previous_price": 379.94
+    },
+    "Acer Aspire ES1-572 Black": {
+      "current_price": 485.9,
+      "previous_price": 485.9
+    },
+    "Acer Aspire 3 A315-21": {
+      "current_price": 393.88,
+      "previous_price": 393.88
+    },
+    "Asus VivoBook Max": {
+      "current_price": 399.0,
+      "previous_price": 399.0
+    },
+    "Asus VivoBook E502NA-GO022T Dark Blue": {
+      "current_price": 399.99,
+      "previous_price": 399.99
+    },
+    "Lenovo ThinkPad E31-80": {
+      "current_price": 404.23,
+      "previous_price": 404.23
+    },
+    "Lenovo V110-15ISK": {
+      "current_price": 454.73,
+      "previous_price": 454.73
+    },
+    "Acer Aspire ES1-732 Black": {
+      "current_price": 410.46,
+      "previous_price": 410.46
+    },
+    "Asus VivoBook 15 X540NA-GQ026T": {
+      "current_price": 410.66,
+      "previous_price": 410.66
+    },
+    "Packard 255 G2": {
+      "current_price": 416.99,
+      "previous_price": 416.99
+    },
+    "Asus EeeBook R416NA-FA014T": {
+      "current_price": 433.3,
+      "previous_price": 433.3
+    },
+    "Acer Aspire 3 A315-51": {
+      "current_price": 436.29,
+      "previous_price": 436.29
+    },
+    "Acer Extensa 15 (2540) Black": {
+      "current_price": 439.73,
+      "previous_price": 439.73
+    },
+    "Acer Aspire A315-51-33TG": {
+      "current_price": 457.38,
+      "previous_price": 457.38
+    },
+    "Lenovo V110-15IKB": {
+      "current_price": 465.95,
+      "previous_price": 465.95
+    },
+    "Asus VivoBook 15 X540UA-DM260 Chocolate Black": {
+      "current_price": 468.56,
+      "previous_price": 468.56
+    },
+    "Lenovo V510 Black": {
+      "current_price": 498.23,
+      "previous_price": 498.23
+    },
+    "Acer Swift 1 SF113-31 Silver": {
+      "current_price": 488.64,
+      "previous_price": 488.64
+    },
+    "Dell Vostro 15": {
+      "current_price": 488.78,
+      "previous_price": 488.78
+    },
+    "Acer Aspire 3 A315-51 Black": {
+      "current_price": 494.71,
+      "previous_price": 494.71
+    },
+    "Dell Vostro 15 (3568) Red": {
+      "current_price": 497.17,
+      "previous_price": 497.17
+    },
+    "HP 250 G3": {
+      "current_price": 520.99,
+      "previous_price": 520.99
+    },
+    "Acer Spin 5": {
+      "current_price": 564.98,
+      "previous_price": 564.98
+    },
+    "HP 350 G1": {
+      "current_price": 577.99,
+      "previous_price": 577.99
+    },
+    "Aspire E1-572G": {
+      "current_price": 581.99,
+      "previous_price": 581.99
+    },
+    "Pavilion": {
+      "current_price": 609.99,
+      "previous_price": 609.99
+    },
+    "Acer Aspire A515-51-5654": {
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    "Dell Inspiron 15": {
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    "Asus VivoBook S14": {
+      "current_price": 729.0,
+      "previous_price": 729.0
+    },
+    "ProBook": {
+      "current_price": 739.99,
+      "previous_price": 739.99
+    },
+    "Inspiron 15": {
+      "current_price": 745.99,
+      "previous_price": 745.99
+    },
+    "Asus ROG STRIX GL553VD-DM256": {
+      "current_price": 899.0,
+      "previous_price": 899.0
+    },
+    "Acer Nitro 5 AN515-51": {
+      "current_price": 1140.62,
+      "previous_price": 1140.62
+    },
+    "Lenovo ThinkPad L570": {
+      "current_price": 999.0,
+      "previous_price": 999.0
+    },
+    "ThinkPad Yoga": {
+      "current_price": 1223.99,
+      "previous_price": 1223.99
+    },
+    "Lenovo ThinkPad L460": {
+      "current_price": 1096.02,
+      "previous_price": 1096.02
+    },
+    "Dell Inspiron 15 (7567) Black": {
+      "current_price": 1144.2,
+      "previous_price": 1144.2
+    },
+    "MSI GL72M 7RDX": {
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    "Asus ROG Strix GL553VD-DM535T": {
+      "current_price": 1101.83,
+      "previous_price": 1101.83
+    },
+    "Dell Latitude 5280": {
+      "current_price": 1102.66,
+      "previous_price": 1102.66
+    },
+    "Dell Latitude 5480": {
+      "current_price": 1338.37,
+      "previous_price": 1338.37
+    },
+    "Lenovo Legion Y520-15IKBM": {
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    "Toshiba Portege Z30-C-16J Grey": {
+      "current_price": 1114.55,
+      "previous_price": 1114.55
+    },
+    "Acer Predator Helios 300 (PH317-51)": {
+      "current_price": 1221.58,
+      "previous_price": 1221.58
+    },
+    "Acer Aspire 7 A715-71G": {
+      "current_price": 1123.87,
+      "previous_price": 1123.87
+    },
+    "Dell Inspiron 17 2in1 (7779) Silver": {
+      "current_price": 1124.2,
+      "previous_price": 1124.2
+    },
+    "Lenovo Legion Y520": {
+      "current_price": 1133.91,
+      "previous_price": 1133.91
+    },
+    "Asus AsusPro Advanced BU401LA-FA271G Dark Grey": {
+      "current_price": 1139.54,
+      "previous_price": 1139.54
+    },
+    "Dell Latitude 5580": {
+      "current_price": 1341.22,
+      "previous_price": 1341.22
+    },
+    "MSI GP62M 7RDX Leopard": {
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    "Lenovo Yoga 720 Grey": {
+      "current_price": 1149.73,
+      "previous_price": 1149.73
+    },
+    "Toshiba Portege Z30-C-16L Grey": {
+      "current_price": 1154.04,
+      "previous_price": 1154.04
+    },
+    "Acer TravelMate P645-S-511A Black": {
+      "current_price": 1170.1,
+      "previous_price": 1170.1
+    },
+    "ThinkPad T540p": {
+      "current_price": 1178.99,
+      "previous_price": 1178.99
+    },
+    "MSI GS63 7RD Stealth": {
+      "current_price": 1179.0,
+      "previous_price": 1179.0
+    },
+    "MSI GL62M 7REX": {
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    "MSI GL62M 7REX2": {
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    "Lenovo Yoga 910 Grey": {
+      "current_price": 1199.73,
+      "previous_price": 1199.73
+    },
+    "Toshiba Portege X30-D-10J Black/Blue": {
+      "current_price": 1203.41,
+      "previous_price": 1203.41
+    },
+    "Lenovo IdeaPad Miix 510 Platinum Silver": {
+      "current_price": 1212.16,
+      "previous_price": 1212.16
+    },
+    "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal": {
+      "current_price": 1235.49,
+      "previous_price": 1235.49
+    },
+    "Asus ZenBook UX530UX-FY040T Blue": {
+      "current_price": 1239.2,
+      "previous_price": 1239.2
+    },
+    "ThinkPad X230": {
+      "current_price": 1244.99,
+      "previous_price": 1244.99
+    },
+    "Asus ROG Strix GL753VE-GC096T": {
+      "current_price": 1259.0,
+      "previous_price": 1259.0
+    },
+    "Apple MacBook Air 13\"": {
+      "current_price": 1347.78,
+      "previous_price": 1347.78
+    },
+    "Hewlett Packard Spectre 13-v106na Dark Ash Silver": {
+      "current_price": 1273.11,
+      "previous_price": 1273.11
+    },
+    "Dell XPS 13": {
+      "current_price": 1281.99,
+      "previous_price": 1281.99
+    },
+    "Toshiba Portege Z30-C-16K Grey": {
+      "current_price": 1294.74,
+      "previous_price": 1294.74
+    },
+    "MSI GL62VR 7RFX": {
+      "current_price": 1299.0,
+      "previous_price": 1299.0
+    },
+    "ThinkPad X240": {
+      "current_price": 1311.99,
+      "previous_price": 1311.99
+    },
+    "Hewlett Packard ProBook 640 G3": {
+      "current_price": 1326.83,
+      "previous_price": 1326.83
+    },
+    "Apple MacBook Pro 13\" Space Gray": {
+      "current_price": 1333.0,
+      "previous_price": 1333.0
+    },
+    "Lenovo ThinkPad T470": {
+      "current_price": 1349.23,
+      "previous_price": 1349.23
+    },
+    "Lenovo ThinkPad Yoga 370 Black": {
+      "current_price": 1362.24,
+      "previous_price": 1362.24
+    },
+    "Toshiba Portege X20W-D-10V Black/Blue": {
+      "current_price": 1366.32,
+      "previous_price": 1366.32
+    },
+    "Asus ASUSPRO B9440UA-GV0279R Gray": {
+      "current_price": 1381.13,
+      "previous_price": 1381.13
+    },
+    "Lenovo Legion Y720": {
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    "Asus ROG Strix GL702VM-GC146T": {
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    "Asus ROG Strix GL702ZC-GC154T": {
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    "Asus ROG Strix GL702ZC-GC209T": {
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    "Asus ROG Strix SCAR Edition GL503VM-ED115T": {
+      "current_price": 1799.0,
+      "previous_price": 1799.0
+    }
+  },
+  "history": [
+    {
+      "name": "Asus VivoBook X441NA-GA190",
+      "current_price": 295.99,
+      "previous_price": null
+    },
+    {
+      "name": "Prestigio SmartBook 133S Dark Grey",
+      "current_price": 299.0,
+      "previous_price": null
+    },
+    {
+      "name": "Prestigio SmartBook 133S Gold",
+      "current_price": 299.0,
+      "previous_price": null
+    },
+    {
+      "name": "Aspire E1-510",
+      "current_price": 306.99,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 321.94,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 356.49,
+      "previous_price": null
+    },
+    {
+      "name": "Hewlett Packard 250 G6 Dark Ash Silver",
+      "current_price": 364.46,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 372.7,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire A315-31-C33J",
+      "current_price": 379.94,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 379.95,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 391.48,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 3 A315-21",
+      "current_price": 393.88,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook Max",
+      "current_price": 399.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook E502NA-GO022T Dark Blue",
+      "current_price": 399.99,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo ThinkPad E31-80",
+      "current_price": 404.23,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 408.98,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 409.63,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire ES1-732 Black",
+      "current_price": 410.46,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook 15 X540NA-GQ026T",
+      "current_price": 410.66,
+      "previous_price": null
+    },
+    {
+      "name": "Packard 255 G2",
+      "current_price": 416.99,
+      "previous_price": null
+    },
+    {
+      "name": "Asus EeeBook R416NA-FA014T",
+      "current_price": 433.3,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 3 A315-51",
+      "current_price": 436.29,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 436.29,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Extensa 15 (2540) Black",
+      "current_price": 439.73,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 454.62,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 454.73,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire A315-51-33TG",
+      "current_price": 457.38,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V110-15IKB",
+      "current_price": 465.95,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook 15 X540UA-DM260 Chocolate Black",
+      "current_price": 468.56,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 469.1,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 484.23,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 485.9,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 487.8,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Swift 1 SF113-31 Silver",
+      "current_price": 488.64,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Vostro 15",
+      "current_price": 488.78,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 3 A315-51 Black",
+      "current_price": 494.71,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Vostro 15 (3568) Red",
+      "current_price": 497.17,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 498.23,
+      "previous_price": null
+    },
+    {
+      "name": "HP 250 G3",
+      "current_price": 520.99,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Spin 5",
+      "current_price": 564.98,
+      "previous_price": null
+    },
+    {
+      "name": "HP 350 G1",
+      "current_price": 577.99,
+      "previous_price": null
+    },
+    {
+      "name": "Aspire E1-572G",
+      "current_price": 581.99,
+      "previous_price": null
+    },
+    {
+      "name": "Pavilion",
+      "current_price": 609.99,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire A515-51-5654",
+      "current_price": 679.0,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Inspiron 15",
+      "current_price": 679.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook S14",
+      "current_price": 729.0,
+      "previous_price": null
+    },
+    {
+      "name": "ProBook",
+      "current_price": 739.99,
+      "previous_price": null
+    },
+    {
+      "name": "Inspiron 15",
+      "current_price": 745.99,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 799.0,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 809.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 899.0,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo ThinkPad L570",
+      "current_price": 999.0,
+      "previous_price": null
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1033.99,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo ThinkPad L460",
+      "current_price": 1096.02,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1098.42,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG Strix GL553VD-DM535T",
+      "current_price": 1101.83,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5280",
+      "current_price": 1102.66,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1110.14,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1112.91,
+      "previous_price": null
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16J Grey",
+      "current_price": 1114.55,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1123.87,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Aspire 7 A715-71G",
+      "current_price": 1123.87,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Inspiron 17 2in1 (7779) Silver",
+      "current_price": 1124.2,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1133.82,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo Legion Y520",
+      "current_price": 1133.91,
+      "previous_price": null
+    },
+    {
+      "name": "Asus AsusPro Advanced BU401LA-FA271G Dark Grey",
+      "current_price": 1139.54,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 1140.62,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1143.4,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1144.2,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1144.4,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1149.0,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GP62M 7RDX Leopard",
+      "current_price": 1149.0,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo Yoga 720 Grey",
+      "current_price": 1149.73,
+      "previous_price": null
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16L Grey",
+      "current_price": 1154.04,
+      "previous_price": null
+    },
+    {
+      "name": "Acer TravelMate P645-S-511A Black",
+      "current_price": 1170.1,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1178.19,
+      "previous_price": null
+    },
+    {
+      "name": "ThinkPad T540p",
+      "current_price": 1178.99,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GS63 7RD Stealth",
+      "current_price": 1179.0,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1187.88,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1187.98,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GL62M 7REX",
+      "current_price": 1199.0,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GL62M 7REX2",
+      "current_price": 1199.0,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo Yoga 910 Grey",
+      "current_price": 1199.73,
+      "previous_price": null
+    },
+    {
+      "name": "Toshiba Portege X30-D-10J Black/Blue",
+      "current_price": 1203.41,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo IdeaPad Miix 510 Platinum Silver",
+      "current_price": 1212.16,
+      "previous_price": null
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1221.58,
+      "previous_price": null
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1223.99,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal",
+      "current_price": 1235.49,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1238.37,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ZenBook UX530UX-FY040T Blue",
+      "current_price": 1239.2,
+      "previous_price": null
+    },
+    {
+      "name": "ThinkPad X230",
+      "current_price": 1244.99,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG Strix GL753VE-GC096T",
+      "current_price": 1259.0,
+      "previous_price": null
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1260.13,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1271.06,
+      "previous_price": null
+    },
+    {
+      "name": "Hewlett Packard Spectre 13-v106na Dark Ash Silver",
+      "current_price": 1273.11,
+      "previous_price": null
+    },
+    {
+      "name": "Dell XPS 13",
+      "current_price": 1281.99,
+      "previous_price": null
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16K Grey",
+      "current_price": 1294.74,
+      "previous_price": null
+    },
+    {
+      "name": "MSI GL62VR 7RFX",
+      "current_price": 1299.0,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1310.39,
+      "previous_price": null
+    },
+    {
+      "name": "ThinkPad X240",
+      "current_price": 1311.99,
+      "previous_price": null
+    },
+    {
+      "name": "Hewlett Packard ProBook 640 G3",
+      "current_price": 1326.83,
+      "previous_price": null
+    },
+    {
+      "name": "Apple MacBook Pro 13\" Space Gray",
+      "current_price": 1333.0,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1337.28,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1338.37,
+      "previous_price": null
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1341.22,
+      "previous_price": null
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1347.78,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo ThinkPad T470",
+      "current_price": 1349.23,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo ThinkPad Yoga 370 Black",
+      "current_price": 1362.24,
+      "previous_price": null
+    },
+    {
+      "name": "Toshiba Portege X20W-D-10V Black/Blue",
+      "current_price": 1366.32,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ASUSPRO B9440UA-GV0279R Gray",
+      "current_price": 1381.13,
+      "previous_price": null
+    },
+    {
+      "name": "Lenovo Legion Y720",
+      "current_price": 1399.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG Strix GL702VM-GC146T",
+      "current_price": 1399.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC154T",
+      "current_price": 1769.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC209T",
+      "current_price": 1769.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus ROG Strix SCAR Edition GL503VM-ED115T",
+      "current_price": 1799.0,
+      "previous_price": null
+    },
+    {
+      "name": "Asus VivoBook X441NA-GA190",
+      "current_price": 295.99,
+      "previous_price": 295.99
+    },
+    {
+      "name": "Prestigio SmartBook 133S Dark Grey",
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    {
+      "name": "Prestigio SmartBook 133S Gold",
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    {
+      "name": "Aspire E1-510",
+      "current_price": 306.99,
+      "previous_price": 306.99
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 321.94,
+      "previous_price": 356.49
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 356.49,
+      "previous_price": 356.49
+    },
+    {
+      "name": "Hewlett Packard 250 G6 Dark Ash Silver",
+      "current_price": 364.46,
+      "previous_price": 364.46
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 372.7,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Acer Aspire A315-31-C33J",
+      "current_price": 379.94,
+      "previous_price": 379.94
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 379.95,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 391.48,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Acer Aspire 3 A315-21",
+      "current_price": 393.88,
+      "previous_price": 393.88
+    },
+    {
+      "name": "Asus VivoBook Max",
+      "current_price": 399.0,
+      "previous_price": 399.0
+    },
+    {
+      "name": "Asus VivoBook E502NA-GO022T Dark Blue",
+      "current_price": 399.99,
+      "previous_price": 399.99
+    },
+    {
+      "name": "Lenovo ThinkPad E31-80",
+      "current_price": 404.23,
+      "previous_price": 404.23
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 408.98,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 409.63,
+      "previous_price": 454.73
+    },
+    {
+      "name": "Acer Aspire ES1-732 Black",
+      "current_price": 410.46,
+      "previous_price": 410.46
+    },
+    {
+      "name": "Asus VivoBook 15 X540NA-GQ026T",
+      "current_price": 410.66,
+      "previous_price": 410.66
+    },
+    {
+      "name": "Packard 255 G2",
+      "current_price": 416.99,
+      "previous_price": 416.99
+    },
+    {
+      "name": "Asus EeeBook R416NA-FA014T",
+      "current_price": 433.3,
+      "previous_price": 433.3
+    },
+    {
+      "name": "Acer Aspire 3 A315-51",
+      "current_price": 436.29,
+      "previous_price": 436.29
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 436.29,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Acer Extensa 15 (2540) Black",
+      "current_price": 439.73,
+      "previous_price": 439.73
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 454.62,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 454.73,
+      "previous_price": 454.73
+    },
+    {
+      "name": "Acer Aspire A315-51-33TG",
+      "current_price": 457.38,
+      "previous_price": 457.38
+    },
+    {
+      "name": "Lenovo V110-15IKB",
+      "current_price": 465.95,
+      "previous_price": 465.95
+    },
+    {
+      "name": "Asus VivoBook 15 X540UA-DM260 Chocolate Black",
+      "current_price": 468.56,
+      "previous_price": 468.56
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 469.1,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 484.23,
+      "previous_price": 498.23
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 485.9,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 487.8,
+      "previous_price": 498.23
+    },
+    {
+      "name": "Acer Swift 1 SF113-31 Silver",
+      "current_price": 488.64,
+      "previous_price": 488.64
+    },
+    {
+      "name": "Dell Vostro 15",
+      "current_price": 488.78,
+      "previous_price": 488.78
+    },
+    {
+      "name": "Acer Aspire 3 A315-51 Black",
+      "current_price": 494.71,
+      "previous_price": 494.71
+    },
+    {
+      "name": "Dell Vostro 15 (3568) Red",
+      "current_price": 497.17,
+      "previous_price": 497.17
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 498.23,
+      "previous_price": 498.23
+    },
+    {
+      "name": "HP 250 G3",
+      "current_price": 520.99,
+      "previous_price": 520.99
+    },
+    {
+      "name": "Acer Spin 5",
+      "current_price": 564.98,
+      "previous_price": 564.98
+    },
+    {
+      "name": "HP 350 G1",
+      "current_price": 577.99,
+      "previous_price": 577.99
+    },
+    {
+      "name": "Aspire E1-572G",
+      "current_price": 581.99,
+      "previous_price": 581.99
+    },
+    {
+      "name": "Pavilion",
+      "current_price": 609.99,
+      "previous_price": 609.99
+    },
+    {
+      "name": "Acer Aspire A515-51-5654",
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    {
+      "name": "Dell Inspiron 15",
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    {
+      "name": "Asus VivoBook S14",
+      "current_price": 729.0,
+      "previous_price": 729.0
+    },
+    {
+      "name": "ProBook",
+      "current_price": 739.99,
+      "previous_price": 739.99
+    },
+    {
+      "name": "Inspiron 15",
+      "current_price": 745.99,
+      "previous_price": 745.99
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 799.0,
+      "previous_price": 899.0
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 809.0,
+      "previous_price": 1140.62
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 899.0,
+      "previous_price": 899.0
+    },
+    {
+      "name": "Lenovo ThinkPad L570",
+      "current_price": 999.0,
+      "previous_price": 999.0
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1033.99,
+      "previous_price": 1223.99
+    },
+    {
+      "name": "Lenovo ThinkPad L460",
+      "current_price": 1096.02,
+      "previous_price": 1096.02
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1098.42,
+      "previous_price": 1144.2
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    {
+      "name": "Asus ROG Strix GL553VD-DM535T",
+      "current_price": 1101.83,
+      "previous_price": 1101.83
+    },
+    {
+      "name": "Dell Latitude 5280",
+      "current_price": 1102.66,
+      "previous_price": 1102.66
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1110.14,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1112.91,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16J Grey",
+      "current_price": 1114.55,
+      "previous_price": 1114.55
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1123.87,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "Acer Aspire 7 A715-71G",
+      "current_price": 1123.87,
+      "previous_price": 1123.87
+    },
+    {
+      "name": "Dell Inspiron 17 2in1 (7779) Silver",
+      "current_price": 1124.2,
+      "previous_price": 1124.2
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1133.82,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Lenovo Legion Y520",
+      "current_price": 1133.91,
+      "previous_price": 1133.91
+    },
+    {
+      "name": "Asus AsusPro Advanced BU401LA-FA271G Dark Grey",
+      "current_price": 1139.54,
+      "previous_price": 1139.54
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 1140.62,
+      "previous_price": 1140.62
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1143.4,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1144.2,
+      "previous_price": 1144.2
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1144.4,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "MSI GP62M 7RDX Leopard",
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "Lenovo Yoga 720 Grey",
+      "current_price": 1149.73,
+      "previous_price": 1149.73
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16L Grey",
+      "current_price": 1154.04,
+      "previous_price": 1154.04
+    },
+    {
+      "name": "Acer TravelMate P645-S-511A Black",
+      "current_price": 1170.1,
+      "previous_price": 1170.1
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1178.19,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "ThinkPad T540p",
+      "current_price": 1178.99,
+      "previous_price": 1178.99
+    },
+    {
+      "name": "MSI GS63 7RD Stealth",
+      "current_price": 1179.0,
+      "previous_price": 1179.0
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1187.88,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1187.98,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "MSI GL62M 7REX",
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    {
+      "name": "MSI GL62M 7REX2",
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    {
+      "name": "Lenovo Yoga 910 Grey",
+      "current_price": 1199.73,
+      "previous_price": 1199.73
+    },
+    {
+      "name": "Toshiba Portege X30-D-10J Black/Blue",
+      "current_price": 1203.41,
+      "previous_price": 1203.41
+    },
+    {
+      "name": "Lenovo IdeaPad Miix 510 Platinum Silver",
+      "current_price": 1212.16,
+      "previous_price": 1212.16
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1221.58,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1223.99,
+      "previous_price": 1223.99
+    },
+    {
+      "name": "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal",
+      "current_price": 1235.49,
+      "previous_price": 1235.49
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1238.37,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Asus ZenBook UX530UX-FY040T Blue",
+      "current_price": 1239.2,
+      "previous_price": 1239.2
+    },
+    {
+      "name": "ThinkPad X230",
+      "current_price": 1244.99,
+      "previous_price": 1244.99
+    },
+    {
+      "name": "Asus ROG Strix GL753VE-GC096T",
+      "current_price": 1259.0,
+      "previous_price": 1259.0
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1260.13,
+      "previous_price": 1347.78
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1271.06,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Hewlett Packard Spectre 13-v106na Dark Ash Silver",
+      "current_price": 1273.11,
+      "previous_price": 1273.11
+    },
+    {
+      "name": "Dell XPS 13",
+      "current_price": 1281.99,
+      "previous_price": 1281.99
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16K Grey",
+      "current_price": 1294.74,
+      "previous_price": 1294.74
+    },
+    {
+      "name": "MSI GL62VR 7RFX",
+      "current_price": 1299.0,
+      "previous_price": 1299.0
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1310.39,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "ThinkPad X240",
+      "current_price": 1311.99,
+      "previous_price": 1311.99
+    },
+    {
+      "name": "Hewlett Packard ProBook 640 G3",
+      "current_price": 1326.83,
+      "previous_price": 1326.83
+    },
+    {
+      "name": "Apple MacBook Pro 13\" Space Gray",
+      "current_price": 1333.0,
+      "previous_price": 1333.0
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1337.28,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1338.37,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1341.22,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1347.78,
+      "previous_price": 1347.78
+    },
+    {
+      "name": "Lenovo ThinkPad T470",
+      "current_price": 1349.23,
+      "previous_price": 1349.23
+    },
+    {
+      "name": "Lenovo ThinkPad Yoga 370 Black",
+      "current_price": 1362.24,
+      "previous_price": 1362.24
+    },
+    {
+      "name": "Toshiba Portege X20W-D-10V Black/Blue",
+      "current_price": 1366.32,
+      "previous_price": 1366.32
+    },
+    {
+      "name": "Asus ASUSPRO B9440UA-GV0279R Gray",
+      "current_price": 1381.13,
+      "previous_price": 1381.13
+    },
+    {
+      "name": "Lenovo Legion Y720",
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    {
+      "name": "Asus ROG Strix GL702VM-GC146T",
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC154T",
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC209T",
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    {
+      "name": "Asus ROG Strix SCAR Edition GL503VM-ED115T",
+      "current_price": 1799.0,
+      "previous_price": 1799.0
+    },
+    {
+      "name": "Asus VivoBook X441NA-GA190",
+      "current_price": 295.99,
+      "previous_price": 295.99
+    },
+    {
+      "name": "Prestigio SmartBook 133S Dark Grey",
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    {
+      "name": "Prestigio SmartBook 133S Gold",
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    {
+      "name": "Aspire E1-510",
+      "current_price": 306.99,
+      "previous_price": 306.99
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 321.94,
+      "previous_price": 356.49
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 356.49,
+      "previous_price": 356.49
+    },
+    {
+      "name": "Hewlett Packard 250 G6 Dark Ash Silver",
+      "current_price": 364.46,
+      "previous_price": 364.46
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 372.7,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Acer Aspire A315-31-C33J",
+      "current_price": 379.94,
+      "previous_price": 379.94
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 379.95,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 391.48,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Acer Aspire 3 A315-21",
+      "current_price": 393.88,
+      "previous_price": 393.88
+    },
+    {
+      "name": "Asus VivoBook Max",
+      "current_price": 399.0,
+      "previous_price": 399.0
+    },
+    {
+      "name": "Asus VivoBook E502NA-GO022T Dark Blue",
+      "current_price": 399.99,
+      "previous_price": 399.99
+    },
+    {
+      "name": "Lenovo ThinkPad E31-80",
+      "current_price": 404.23,
+      "previous_price": 404.23
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 408.98,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 409.63,
+      "previous_price": 454.73
+    },
+    {
+      "name": "Acer Aspire ES1-732 Black",
+      "current_price": 410.46,
+      "previous_price": 410.46
+    },
+    {
+      "name": "Asus VivoBook 15 X540NA-GQ026T",
+      "current_price": 410.66,
+      "previous_price": 410.66
+    },
+    {
+      "name": "Packard 255 G2",
+      "current_price": 416.99,
+      "previous_price": 416.99
+    },
+    {
+      "name": "Asus EeeBook R416NA-FA014T",
+      "current_price": 433.3,
+      "previous_price": 433.3
+    },
+    {
+      "name": "Acer Aspire 3 A315-51",
+      "current_price": 436.29,
+      "previous_price": 436.29
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 436.29,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Acer Extensa 15 (2540) Black",
+      "current_price": 439.73,
+      "previous_price": 439.73
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 454.62,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 454.73,
+      "previous_price": 454.73
+    },
+    {
+      "name": "Acer Aspire A315-51-33TG",
+      "current_price": 457.38,
+      "previous_price": 457.38
+    },
+    {
+      "name": "Lenovo V110-15IKB",
+      "current_price": 465.95,
+      "previous_price": 465.95
+    },
+    {
+      "name": "Asus VivoBook 15 X540UA-DM260 Chocolate Black",
+      "current_price": 468.56,
+      "previous_price": 468.56
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 469.1,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 484.23,
+      "previous_price": 498.23
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 485.9,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 487.8,
+      "previous_price": 498.23
+    },
+    {
+      "name": "Acer Swift 1 SF113-31 Silver",
+      "current_price": 488.64,
+      "previous_price": 488.64
+    },
+    {
+      "name": "Dell Vostro 15",
+      "current_price": 488.78,
+      "previous_price": 488.78
+    },
+    {
+      "name": "Acer Aspire 3 A315-51 Black",
+      "current_price": 494.71,
+      "previous_price": 494.71
+    },
+    {
+      "name": "Dell Vostro 15 (3568) Red",
+      "current_price": 497.17,
+      "previous_price": 497.17
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 498.23,
+      "previous_price": 498.23
+    },
+    {
+      "name": "HP 250 G3",
+      "current_price": 520.99,
+      "previous_price": 520.99
+    },
+    {
+      "name": "Acer Spin 5",
+      "current_price": 564.98,
+      "previous_price": 564.98
+    },
+    {
+      "name": "HP 350 G1",
+      "current_price": 577.99,
+      "previous_price": 577.99
+    },
+    {
+      "name": "Aspire E1-572G",
+      "current_price": 581.99,
+      "previous_price": 581.99
+    },
+    {
+      "name": "Pavilion",
+      "current_price": 609.99,
+      "previous_price": 609.99
+    },
+    {
+      "name": "Acer Aspire A515-51-5654",
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    {
+      "name": "Dell Inspiron 15",
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    {
+      "name": "Asus VivoBook S14",
+      "current_price": 729.0,
+      "previous_price": 729.0
+    },
+    {
+      "name": "ProBook",
+      "current_price": 739.99,
+      "previous_price": 739.99
+    },
+    {
+      "name": "Inspiron 15",
+      "current_price": 745.99,
+      "previous_price": 745.99
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 799.0,
+      "previous_price": 899.0
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 809.0,
+      "previous_price": 1140.62
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 899.0,
+      "previous_price": 899.0
+    },
+    {
+      "name": "Lenovo ThinkPad L570",
+      "current_price": 999.0,
+      "previous_price": 999.0
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1033.99,
+      "previous_price": 1223.99
+    },
+    {
+      "name": "Lenovo ThinkPad L460",
+      "current_price": 1096.02,
+      "previous_price": 1096.02
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1098.42,
+      "previous_price": 1144.2
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    {
+      "name": "Asus ROG Strix GL553VD-DM535T",
+      "current_price": 1101.83,
+      "previous_price": 1101.83
+    },
+    {
+      "name": "Dell Latitude 5280",
+      "current_price": 1102.66,
+      "previous_price": 1102.66
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1110.14,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1112.91,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16J Grey",
+      "current_price": 1114.55,
+      "previous_price": 1114.55
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1123.87,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "Acer Aspire 7 A715-71G",
+      "current_price": 1123.87,
+      "previous_price": 1123.87
+    },
+    {
+      "name": "Dell Inspiron 17 2in1 (7779) Silver",
+      "current_price": 1124.2,
+      "previous_price": 1124.2
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1133.82,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Lenovo Legion Y520",
+      "current_price": 1133.91,
+      "previous_price": 1133.91
+    },
+    {
+      "name": "Asus AsusPro Advanced BU401LA-FA271G Dark Grey",
+      "current_price": 1139.54,
+      "previous_price": 1139.54
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 1140.62,
+      "previous_price": 1140.62
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1143.4,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1144.2,
+      "previous_price": 1144.2
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1144.4,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "MSI GP62M 7RDX Leopard",
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "Lenovo Yoga 720 Grey",
+      "current_price": 1149.73,
+      "previous_price": 1149.73
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16L Grey",
+      "current_price": 1154.04,
+      "previous_price": 1154.04
+    },
+    {
+      "name": "Acer TravelMate P645-S-511A Black",
+      "current_price": 1170.1,
+      "previous_price": 1170.1
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1178.19,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "ThinkPad T540p",
+      "current_price": 1178.99,
+      "previous_price": 1178.99
+    },
+    {
+      "name": "MSI GS63 7RD Stealth",
+      "current_price": 1179.0,
+      "previous_price": 1179.0
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1187.88,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1187.98,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "MSI GL62M 7REX",
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    {
+      "name": "MSI GL62M 7REX2",
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    {
+      "name": "Lenovo Yoga 910 Grey",
+      "current_price": 1199.73,
+      "previous_price": 1199.73
+    },
+    {
+      "name": "Toshiba Portege X30-D-10J Black/Blue",
+      "current_price": 1203.41,
+      "previous_price": 1203.41
+    },
+    {
+      "name": "Lenovo IdeaPad Miix 510 Platinum Silver",
+      "current_price": 1212.16,
+      "previous_price": 1212.16
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1221.58,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1223.99,
+      "previous_price": 1223.99
+    },
+    {
+      "name": "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal",
+      "current_price": 1235.49,
+      "previous_price": 1235.49
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1238.37,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Asus ZenBook UX530UX-FY040T Blue",
+      "current_price": 1239.2,
+      "previous_price": 1239.2
+    },
+    {
+      "name": "ThinkPad X230",
+      "current_price": 1244.99,
+      "previous_price": 1244.99
+    },
+    {
+      "name": "Asus ROG Strix GL753VE-GC096T",
+      "current_price": 1259.0,
+      "previous_price": 1259.0
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1260.13,
+      "previous_price": 1347.78
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1271.06,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Hewlett Packard Spectre 13-v106na Dark Ash Silver",
+      "current_price": 1273.11,
+      "previous_price": 1273.11
+    },
+    {
+      "name": "Dell XPS 13",
+      "current_price": 1281.99,
+      "previous_price": 1281.99
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16K Grey",
+      "current_price": 1294.74,
+      "previous_price": 1294.74
+    },
+    {
+      "name": "MSI GL62VR 7RFX",
+      "current_price": 1299.0,
+      "previous_price": 1299.0
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1310.39,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "ThinkPad X240",
+      "current_price": 1311.99,
+      "previous_price": 1311.99
+    },
+    {
+      "name": "Hewlett Packard ProBook 640 G3",
+      "current_price": 1326.83,
+      "previous_price": 1326.83
+    },
+    {
+      "name": "Apple MacBook Pro 13\" Space Gray",
+      "current_price": 1333.0,
+      "previous_price": 1333.0
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1337.28,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1338.37,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1341.22,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1347.78,
+      "previous_price": 1347.78
+    },
+    {
+      "name": "Lenovo ThinkPad T470",
+      "current_price": 1349.23,
+      "previous_price": 1349.23
+    },
+    {
+      "name": "Lenovo ThinkPad Yoga 370 Black",
+      "current_price": 1362.24,
+      "previous_price": 1362.24
+    },
+    {
+      "name": "Toshiba Portege X20W-D-10V Black/Blue",
+      "current_price": 1366.32,
+      "previous_price": 1366.32
+    },
+    {
+      "name": "Asus ASUSPRO B9440UA-GV0279R Gray",
+      "current_price": 1381.13,
+      "previous_price": 1381.13
+    },
+    {
+      "name": "Lenovo Legion Y720",
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    {
+      "name": "Asus ROG Strix GL702VM-GC146T",
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC154T",
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC209T",
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    {
+      "name": "Asus ROG Strix SCAR Edition GL503VM-ED115T",
+      "current_price": 1799.0,
+      "previous_price": 1799.0
+    },
+    {
+      "name": "Asus VivoBook X441NA-GA190",
+      "current_price": 295.99,
+      "previous_price": 295.99
+    },
+    {
+      "name": "Prestigio SmartBook 133S Dark Grey",
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    {
+      "name": "Prestigio SmartBook 133S Gold",
+      "current_price": 299.0,
+      "previous_price": 299.0
+    },
+    {
+      "name": "Aspire E1-510",
+      "current_price": 306.99,
+      "previous_price": 306.99
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 321.94,
+      "previous_price": 356.49
+    },
+    {
+      "name": "Lenovo V110-15IAP",
+      "current_price": 356.49,
+      "previous_price": 356.49
+    },
+    {
+      "name": "Hewlett Packard 250 G6 Dark Ash Silver",
+      "current_price": 364.46,
+      "previous_price": 364.46
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 372.7,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Acer Aspire A315-31-C33J",
+      "current_price": 379.94,
+      "previous_price": 379.94
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 379.95,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 391.48,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Acer Aspire 3 A315-21",
+      "current_price": 393.88,
+      "previous_price": 393.88
+    },
+    {
+      "name": "Asus VivoBook Max",
+      "current_price": 399.0,
+      "previous_price": 399.0
+    },
+    {
+      "name": "Asus VivoBook E502NA-GO022T Dark Blue",
+      "current_price": 399.99,
+      "previous_price": 399.99
+    },
+    {
+      "name": "Lenovo ThinkPad E31-80",
+      "current_price": 404.23,
+      "previous_price": 404.23
+    },
+    {
+      "name": "Acer Aspire 3 A315-31 Black",
+      "current_price": 408.98,
+      "previous_price": 408.98
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 409.63,
+      "previous_price": 454.73
+    },
+    {
+      "name": "Acer Aspire ES1-732 Black",
+      "current_price": 410.46,
+      "previous_price": 410.46
+    },
+    {
+      "name": "Asus VivoBook 15 X540NA-GQ026T",
+      "current_price": 410.66,
+      "previous_price": 410.66
+    },
+    {
+      "name": "Packard 255 G2",
+      "current_price": 416.99,
+      "previous_price": 416.99
+    },
+    {
+      "name": "Asus EeeBook R416NA-FA014T",
+      "current_price": 433.3,
+      "previous_price": 433.3
+    },
+    {
+      "name": "Acer Aspire 3 A315-51",
+      "current_price": 436.29,
+      "previous_price": 436.29
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 436.29,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Acer Extensa 15 (2540) Black",
+      "current_price": 439.73,
+      "previous_price": 439.73
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 454.62,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V110-15ISK",
+      "current_price": 454.73,
+      "previous_price": 454.73
+    },
+    {
+      "name": "Acer Aspire A315-51-33TG",
+      "current_price": 457.38,
+      "previous_price": 457.38
+    },
+    {
+      "name": "Lenovo V110-15IKB",
+      "current_price": 465.95,
+      "previous_price": 465.95
+    },
+    {
+      "name": "Asus VivoBook 15 X540UA-DM260 Chocolate Black",
+      "current_price": 468.56,
+      "previous_price": 468.56
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 469.1,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 484.23,
+      "previous_price": 498.23
+    },
+    {
+      "name": "Acer Aspire ES1-572 Black",
+      "current_price": 485.9,
+      "previous_price": 485.9
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 487.8,
+      "previous_price": 498.23
+    },
+    {
+      "name": "Acer Swift 1 SF113-31 Silver",
+      "current_price": 488.64,
+      "previous_price": 488.64
+    },
+    {
+      "name": "Dell Vostro 15",
+      "current_price": 488.78,
+      "previous_price": 488.78
+    },
+    {
+      "name": "Acer Aspire 3 A315-51 Black",
+      "current_price": 494.71,
+      "previous_price": 494.71
+    },
+    {
+      "name": "Dell Vostro 15 (3568) Red",
+      "current_price": 497.17,
+      "previous_price": 497.17
+    },
+    {
+      "name": "Lenovo V510 Black",
+      "current_price": 498.23,
+      "previous_price": 498.23
+    },
+    {
+      "name": "HP 250 G3",
+      "current_price": 520.99,
+      "previous_price": 520.99
+    },
+    {
+      "name": "Acer Spin 5",
+      "current_price": 564.98,
+      "previous_price": 564.98
+    },
+    {
+      "name": "HP 350 G1",
+      "current_price": 577.99,
+      "previous_price": 577.99
+    },
+    {
+      "name": "Aspire E1-572G",
+      "current_price": 581.99,
+      "previous_price": 581.99
+    },
+    {
+      "name": "Pavilion",
+      "current_price": 609.99,
+      "previous_price": 609.99
+    },
+    {
+      "name": "Acer Aspire A515-51-5654",
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    {
+      "name": "Dell Inspiron 15",
+      "current_price": 679.0,
+      "previous_price": 679.0
+    },
+    {
+      "name": "Asus VivoBook S14",
+      "current_price": 729.0,
+      "previous_price": 729.0
+    },
+    {
+      "name": "ProBook",
+      "current_price": 739.99,
+      "previous_price": 739.99
+    },
+    {
+      "name": "Inspiron 15",
+      "current_price": 745.99,
+      "previous_price": 745.99
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 799.0,
+      "previous_price": 899.0
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 809.0,
+      "previous_price": 1140.62
+    },
+    {
+      "name": "Asus ROG STRIX GL553VD-DM256",
+      "current_price": 899.0,
+      "previous_price": 899.0
+    },
+    {
+      "name": "Lenovo ThinkPad L570",
+      "current_price": 999.0,
+      "previous_price": 999.0
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1033.99,
+      "previous_price": 1223.99
+    },
+    {
+      "name": "Lenovo ThinkPad L460",
+      "current_price": 1096.02,
+      "previous_price": 1096.02
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1098.42,
+      "previous_price": 1144.2
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    {
+      "name": "MSI GL72M 7RDX",
+      "current_price": 1099.0,
+      "previous_price": 1099.0
+    },
+    {
+      "name": "Asus ROG Strix GL553VD-DM535T",
+      "current_price": 1101.83,
+      "previous_price": 1101.83
+    },
+    {
+      "name": "Dell Latitude 5280",
+      "current_price": 1102.66,
+      "previous_price": 1102.66
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1110.14,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1112.91,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16J Grey",
+      "current_price": 1114.55,
+      "previous_price": 1114.55
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1123.87,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "Acer Aspire 7 A715-71G",
+      "current_price": 1123.87,
+      "previous_price": 1123.87
+    },
+    {
+      "name": "Dell Inspiron 17 2in1 (7779) Silver",
+      "current_price": 1124.2,
+      "previous_price": 1124.2
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1133.82,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Lenovo Legion Y520",
+      "current_price": 1133.91,
+      "previous_price": 1133.91
+    },
+    {
+      "name": "Asus AsusPro Advanced BU401LA-FA271G Dark Grey",
+      "current_price": 1139.54,
+      "previous_price": 1139.54
+    },
+    {
+      "name": "Acer Nitro 5 AN515-51",
+      "current_price": 1140.62,
+      "previous_price": 1140.62
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1143.4,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Dell Inspiron 15 (7567) Black",
+      "current_price": 1144.2,
+      "previous_price": 1144.2
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1144.4,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Lenovo Legion Y520-15IKBM",
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "MSI GP62M 7RDX Leopard",
+      "current_price": 1149.0,
+      "previous_price": 1149.0
+    },
+    {
+      "name": "Lenovo Yoga 720 Grey",
+      "current_price": 1149.73,
+      "previous_price": 1149.73
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16L Grey",
+      "current_price": 1154.04,
+      "previous_price": 1154.04
+    },
+    {
+      "name": "Acer TravelMate P645-S-511A Black",
+      "current_price": 1170.1,
+      "previous_price": 1170.1
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1178.19,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "ThinkPad T540p",
+      "current_price": 1178.99,
+      "previous_price": 1178.99
+    },
+    {
+      "name": "MSI GS63 7RD Stealth",
+      "current_price": 1179.0,
+      "previous_price": 1179.0
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1187.88,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1187.98,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "MSI GL62M 7REX",
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    {
+      "name": "MSI GL62M 7REX2",
+      "current_price": 1199.0,
+      "previous_price": 1199.0
+    },
+    {
+      "name": "Lenovo Yoga 910 Grey",
+      "current_price": 1199.73,
+      "previous_price": 1199.73
+    },
+    {
+      "name": "Toshiba Portege X30-D-10J Black/Blue",
+      "current_price": 1203.41,
+      "previous_price": 1203.41
+    },
+    {
+      "name": "Lenovo IdeaPad Miix 510 Platinum Silver",
+      "current_price": 1212.16,
+      "previous_price": 1212.16
+    },
+    {
+      "name": "Acer Predator Helios 300 (PH317-51)",
+      "current_price": 1221.58,
+      "previous_price": 1221.58
+    },
+    {
+      "name": "ThinkPad Yoga",
+      "current_price": 1223.99,
+      "previous_price": 1223.99
+    },
+    {
+      "name": "Asus VivoBook Pro 15 N580VN-FI006T Gold Metal",
+      "current_price": 1235.49,
+      "previous_price": 1235.49
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1238.37,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Asus ZenBook UX530UX-FY040T Blue",
+      "current_price": 1239.2,
+      "previous_price": 1239.2
+    },
+    {
+      "name": "ThinkPad X230",
+      "current_price": 1244.99,
+      "previous_price": 1244.99
+    },
+    {
+      "name": "Asus ROG Strix GL753VE-GC096T",
+      "current_price": 1259.0,
+      "previous_price": 1259.0
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1260.13,
+      "previous_price": 1347.78
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1271.06,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Hewlett Packard Spectre 13-v106na Dark Ash Silver",
+      "current_price": 1273.11,
+      "previous_price": 1273.11
+    },
+    {
+      "name": "Dell XPS 13",
+      "current_price": 1281.99,
+      "previous_price": 1281.99
+    },
+    {
+      "name": "Toshiba Portege Z30-C-16K Grey",
+      "current_price": 1294.74,
+      "previous_price": 1294.74
+    },
+    {
+      "name": "MSI GL62VR 7RFX",
+      "current_price": 1299.0,
+      "previous_price": 1299.0
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1310.39,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "ThinkPad X240",
+      "current_price": 1311.99,
+      "previous_price": 1311.99
+    },
+    {
+      "name": "Hewlett Packard ProBook 640 G3",
+      "current_price": 1326.83,
+      "previous_price": 1326.83
+    },
+    {
+      "name": "Apple MacBook Pro 13\" Space Gray",
+      "current_price": 1333.0,
+      "previous_price": 1333.0
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1337.28,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Dell Latitude 5480",
+      "current_price": 1338.37,
+      "previous_price": 1338.37
+    },
+    {
+      "name": "Dell Latitude 5580",
+      "current_price": 1341.22,
+      "previous_price": 1341.22
+    },
+    {
+      "name": "Apple MacBook Air 13\"",
+      "current_price": 1347.78,
+      "previous_price": 1347.78
+    },
+    {
+      "name": "Lenovo ThinkPad T470",
+      "current_price": 1349.23,
+      "previous_price": 1349.23
+    },
+    {
+      "name": "Lenovo ThinkPad Yoga 370 Black",
+      "current_price": 1362.24,
+      "previous_price": 1362.24
+    },
+    {
+      "name": "Toshiba Portege X20W-D-10V Black/Blue",
+      "current_price": 1366.32,
+      "previous_price": 1366.32
+    },
+    {
+      "name": "Asus ASUSPRO B9440UA-GV0279R Gray",
+      "current_price": 1381.13,
+      "previous_price": 1381.13
+    },
+    {
+      "name": "Lenovo Legion Y720",
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    {
+      "name": "Asus ROG Strix GL702VM-GC146T",
+      "current_price": 1399.0,
+      "previous_price": 1399.0
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC154T",
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    {
+      "name": "Asus ROG Strix GL702ZC-GC209T",
+      "current_price": 1769.0,
+      "previous_price": 1769.0
+    },
+    {
+      "name": "Asus ROG Strix SCAR Edition GL503VM-ED115T",
+      "current_price": 1799.0,
+      "previous_price": 1799.0
+    }
+  ]
+}
